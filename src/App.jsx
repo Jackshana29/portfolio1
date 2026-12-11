@@ -4,7 +4,7 @@ function App() {
   return (
     <div>
       <nav>
-        <h2>Jackshana.</h2>
+        <h2>Jackshanaa</h2>
         <div>
           <a href="#home">Home</a>
           <a href="#about">About</a>
